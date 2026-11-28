@@ -16,6 +16,16 @@ Fenglab 独立网站。
 
 网站地址：<https://fenglab.sheephjc.cn/>
 
+### greenleague
+
+免登录的日本麻将联赛计分簿，电脑和手机共用同一份服务器数据。支持三麻与四麻对局录入、自动计分，以及段位场和鬼神杯成绩统计。
+
+提供雀士档案、联赛榜单和成绩走势查询；役满殿堂可记录役满、补登遗漏记录，并查看对应奖状。
+
+网站地址：<https://greenleague.xiaoelong.cn/>
+
+项目仓库：<https://github.com/sheephjc/GreenLeague>
+
 ## 游戏
 
 ### 漳州麻将联机版
